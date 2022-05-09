@@ -19,6 +19,24 @@ Another problem is blockchain. Many past projects were made without any blockcha
 
 ## The Solution
 
+Our solution is to build the platform framework and tools that allow for interconnected projects and portability of assets between them. The ability to travel in the virtual world requires the use of software tools to bridge the gaps in existing projects and define the next generation of project connectivity.
+
+### Connecting to other metaverse projects
+Knowhere Metaverse Platform will also enable the ability to connect to virtually any existing metaverse projects. It will even connect projects that are not using blockchain technology or that are private or have closed access, creating benefits for all.
+
+### Integrating and connecting blockchain
+Knowhere is a multi-blockchain project. Using several blockchain will facilitate the use of the platform tools to give project builders the widest range of abilities. Metaverse as a Platform needs to be cross-chain out of the box.
+
+### Worldwide Interconnected Metaverse (WIM).
+Knowhere will use the following setup of “Layers” for blockchain (and similar, like DAGs) to have full functionality.
+WIM is like a kernel and can include; the "blockchain" layer, the "subnet/sidechain" layer, "cross-chain" layer, the "description" Layer, and the "platform" layer.
+
+* pLayer (Platform Layer - Main protocol and security layer for all layers. Group transaction processing)
+* xLayer (Cross-Chain Layer - Hub to connect and transfer assets between protocols, secured by pLayer)
+* bLayer (Blockchain/Dag Layer - Financial Transaction Layer, DeFi and Trading included, secured by pLayer)
+* sLayer (Subnet/Side-chain/Shard Layer - In-Game Transaction and Storage Layer, built for speed and scalability)
+* dLayer (Description/Storage Layer - Asset Description and Information Storage, like IPFS for WIM)
+
 
 
 
