@@ -35,7 +35,7 @@ Knowhere is a multi-blockchain project. Using several blockchain will facilitate
 By leveraging multiple existing and proven protocols, Knowhere can offer security, scalability, interoperability, asset mobility, and speed. 
 Knowhere would not compete with any existing protocols, it would connect and expand them all.
 
-* pLayer - Platform Main-net Layer ( most secure because it does not need to be as scalable as the side-chain/sub-net chains. Therefore it can take more time to verify transactions and more nodes validating the chain and reaching consensus).
+* pLayer - Platform Mainnet Layer ( most secure because it does not need to be as scalable as the side-chain/subnet chains. Therefore it can take more time to verify transactions and more nodes validating the chain and reaching consensus).
 * dLayer - DeFi and Trading Layer (will require speed of finality and security. Can be setup like a "Layer 2")
 * gLayer - Game, Metaverse and Database Layer (in-game micro-transactions. Ownership finality get verified again using xLayer and pLayer for consensus finality)
 * sLayer - Server, Storage and Information Layer (used like an information database for NFT IPFS. Not for transactions of value) 
@@ -61,4 +61,7 @@ This works the same, except that a new asset mint doesn’t require the duplicat
 To exit a non-blockchain system with an asset, it may require the use of an oracle for proof of asset control to duplicate an asset. This doesn’t transfer any value, it simply creates a new asset with the other assets' attributes and looks the same. Copyright ownership still remains with the original owner and the user must take responsibility if they use a copy of the asset without permission. It still requires minting the new asset. Knowhere would provide tools to help automate this process for the users.
 
 
+## Which blockchain will be used for the Platform Layer (pLayer)?
+
+At launch, Ethereum will be used for the Knowhere Metaverse Platform mainnet, pLayer. Projects also have the ability to choose other blockchain or DAG protocols for their setup of pLayer. They can even launch their own blockchain. This is an open source project and it is encouraged to build new things and invent new solutions.
 
