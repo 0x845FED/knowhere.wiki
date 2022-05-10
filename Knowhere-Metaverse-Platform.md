@@ -65,3 +65,5 @@ To exit a non-blockchain system with an asset, it may require the use of an orac
 
 At launch, Ethereum will be used for the Knowhere Metaverse Platform mainnet, pLayer. Projects also have the ability to choose other blockchain or DAG protocols for their setup of pLayer. They can even launch their own blockchain. This is an open source project and it is encouraged to build new things and invent new solutions.
 
+See our token metrics for more information. This is currently a work in progress and subject to change.
+
